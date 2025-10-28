@@ -1,0 +1,9 @@
+.env
+
+.idea
+
+__pycache__
+helper_function/__pycache__
+helper_function/logs/
+logs/
+
